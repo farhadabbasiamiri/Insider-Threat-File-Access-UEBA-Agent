@@ -5,7 +5,11 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 # CERT licence forbids redistribution: never commit the dataset or anything derived row-by-row from it
-data/
+data/*
+# Exception: the blinded rating items, so teammates can rate (key.json and ratings.json stay local)
+!data/rating/
+data/rating/*
+!data/rating/items.json
 # Course handouts (Laurentian): kept locally, not published in this public repo
 Group 8A.pdf
 notes/*.pdf

@@ -335,6 +335,8 @@ The automated rubric can't tell the narrative writers apart, so RQ4 also uses a 
 
 Raters also tick a box when the summary contains a claim the evidence doesn't support.
 
+**Teammates: you don't need step 1.** The 18 items are already in the repo (`data/rating/items.json`). After `uv sync`, run step 2 from the project folder (on Windows: `uv run python -m streamlit run src/ueba/rating_app.py`), enter your name and rate all 18. Your scores save to `data/rating/ratings.json`; send that file to whoever runs step 3. The writer key (`key.json`) is deliberately not in the repo, so the rating stays blind.
+
 ![Blind rating page](docs/screenshots/07-rating.png)
 
 **Limitation:** the template's fixed wording is recognisable, so blinding fully separates the LLMs from each other but only partly separates them from the template.

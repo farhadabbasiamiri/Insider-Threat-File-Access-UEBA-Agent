@@ -1,0 +1,396 @@
+[
+  {
+    "item_id": "R927864",
+    "subject": "U0606",
+    "risk_level": "Medium",
+    "risk_score": 54.7,
+    "evidence": [
+      {
+        "rule": "AFTER_HOURS",
+        "description": "6 activities outside 07:00-19:00 on 2011-01-05, against a baseline of 0.0 (threshold 5.0). Seen on 1 day."
+      }
+    ],
+    "summary": "The activity presents a Medium risk level with a score of 54.7. The primary deviation observed was 6 activities occurring outside the standard 07:00-19:00 window on 2011-01-05, against a baseline of 0.0. Human review is required before any action is taken.",
+    "possible_benign_explanations": [
+      "A deadline, release or incident needing late work.",
+      "A temporary on-call rotation or a new shift pattern not yet in the baseline."
+    ]
+  },
+  {
+    "item_id": "R368472",
+    "subject": "U0789",
+    "risk_level": "High",
+    "risk_score": 66.0,
+    "evidence": [
+      {
+        "rule": "NEW_USB_USER",
+        "description": "2 USB device connections on 2010-09-11, against a baseline of 0.0 (threshold 0.0). Seen on 3 days."
+      },
+      {
+        "rule": "OTHER_USER_PC",
+        "description": "1 logons to another user's assigned PC on 2010-06-14, against a baseline of 0.0 (threshold 0.0). Seen on 2 days."
+      }
+    ],
+    "summary": "U0789 (ProductionLineWorker, Manufacturing) has a High Risk Score of 66 based on 2 Finding(s): NEW_USB_USER, OTHER_USER_PC. Most notable: 2 USB device connections on 2010-09-11, against a baseline of 0.0 (threshold 0.0). Seen on 3 days. This activity deviates from the user's baseline and requires human review before any action.",
+    "possible_benign_explanations": [
+      "A new task that needs removable media, such as a presentation at an offline venue or a lab instrument.",
+      "A new device that needs USB setup.",
+      "Approved transfers to an air-gapped system.",
+      "Charging a phone or other device (some connections log as storage)."
+    ]
+  },
+  {
+    "item_id": "R914628",
+    "subject": "U0035",
+    "risk_level": "High",
+    "risk_score": 96.3,
+    "evidence": [
+      {
+        "rule": "MASS_DOWNLOAD",
+        "description": "30 file transfers in one day on 2026-09-28, against a baseline of 1.6 (threshold 25.0). Seen on 2 days."
+      },
+      {
+        "rule": "NEW_DEVICE_TRANSFER",
+        "description": "30 transfers from a device not seen in the baseline on 2026-09-28, against a baseline of 0.0 (threshold 5.0). Seen on 2 days."
+      },
+      {
+        "rule": "SUSTAINED_INCREASE",
+        "description": "78 file transfers over 14 days in the window ending 2026-09-30, against a baseline of 23.0 (threshold 44.2). Seen on 3 days."
+      }
+    ],
+    "summary": "High risk level (96.3) with 3 findings. The activity deviated from baseline in MASS_DOWNLOAD, NEW_DEVICE_TRANSFER, and SUSTAINED_INCREASE rules. Human review is required before any action.",
+    "possible_benign_explanations": [
+      "Preparing a report, audit pack or board submission that needs many files at once.",
+      "Migrating files to a new system, laptop or project share.",
+      "Offline work before travel, with approval to work offline."
+    ]
+  },
+  {
+    "item_id": "R679105",
+    "subject": "U0098",
+    "risk_level": "High",
+    "risk_score": 87.6,
+    "evidence": [
+      {
+        "rule": "AFTER_HOURS",
+        "description": "27 activities outside 07:00-19:00 on 2026-09-17, against a baseline of 0.0 (threshold 5.0). Seen on 4 days."
+      },
+      {
+        "rule": "SUSTAINED_INCREASE",
+        "description": "46 file transfers over 14 days in the window ending 2026-09-29, against a baseline of 14.0 (threshold 30.8). Seen on 12 days."
+      }
+    ],
+    "summary": "U0098 (Recruiter, HR) has a High Risk Score of 87.6 based on 2 Finding(s): AFTER_HOURS, SUSTAINED_INCREASE. Most notable: 27 activities outside 07:00-19:00 on 2026-09-17, against a baseline of 0.0 (threshold 5.0). Seen on 4 days. This activity deviates from the user's baseline and requires human review before any action.",
+    "possible_benign_explanations": [
+      "A deadline, release or incident needing late work.",
+      "A temporary on-call rotation or a new shift pattern not yet in the baseline.",
+      "Working from another time zone while travelling.",
+      "A scheduled job or sync client running under the person's account."
+    ]
+  },
+  {
+    "item_id": "R672283",
+    "subject": "U0146",
+    "risk_level": "High",
+    "risk_score": 66.5,
+    "evidence": [
+      {
+        "rule": "SUSTAINED_INCREASE",
+        "description": "54 file transfers over 14 days in the window ending 2010-06-28, against a baseline of 14.4 (threshold 52.8). Seen on 4 days."
+      },
+      {
+        "rule": "EXECUTABLE_TO_USB",
+        "description": "1 executable files copied to removable media on 2010-07-12, against a baseline of 0.0 (threshold 0.0). Seen on 4 days."
+      }
+    ],
+    "summary": "U0146 (Attorney, PurchasingAndContracts) has a High Risk Score of 66.5 based on 2 Finding(s): SUSTAINED_INCREASE, EXECUTABLE_TO_USB. Most notable: 54 file transfers over 14 days in the window ending 2010-06-28, against a baseline of 14.4 (threshold 52.8). Seen on 4 days. This activity deviates from the user's baseline and requires human review before any action.",
+    "possible_benign_explanations": [
+      "A longer project phase, such as a product launch or audit season.",
+      "A changed role that involves more document handling.",
+      "Gradually adopting offline or local workflows.",
+      "Covering for an absent colleague."
+    ]
+  },
+  {
+    "item_id": "R354248",
+    "subject": "U0606",
+    "risk_level": "Medium",
+    "risk_score": 54.7,
+    "evidence": [
+      {
+        "rule": "AFTER_HOURS",
+        "description": "6 activities outside 07:00-19:00 on 2011-01-05, against a baseline of 0.0 (threshold 5.0). Seen on 1 day."
+      }
+    ],
+    "summary": "The subject's activity deviated from their baseline by performing 6 activities outside of regular working hours on 2011-01-05, exceeding the threshold of 5.0. This is a medium-risk activity. Human review is required before any action. The risk level is Medium with a score of 54.7.",
+    "possible_benign_explanations": [
+      "A deadline, release or incident needing late work.",
+      "A temporary on-call rotation or a new shift pattern not yet in the baseline.",
+      "Working from another time zone while travelling."
+    ]
+  },
+  {
+    "item_id": "R520541",
+    "subject": "U0002",
+    "risk_level": "Medium",
+    "risk_score": 51.1,
+    "evidence": [
+      {
+        "rule": "SUSTAINED_INCREASE",
+        "description": "75 file transfers over 14 days in the window ending 2026-09-30, against a baseline of 29.0 (threshold 58.6). Seen on 8 days."
+      }
+    ],
+    "summary": "U0002 (Payroll Specialist, HR) has a Medium Risk Score of 51.1 based on 1 Finding(s): SUSTAINED_INCREASE. Most notable: 75 file transfers over 14 days in the window ending 2026-09-30, against a baseline of 29.0 (threshold 58.6). Seen on 8 days. This activity deviates from the user's baseline and requires human review before any action.",
+    "possible_benign_explanations": [
+      "A longer project phase, such as a product launch or audit season.",
+      "A changed role that involves more document handling.",
+      "Gradually adopting offline or local workflows.",
+      "Covering for an absent colleague."
+    ]
+  },
+  {
+    "item_id": "R755163",
+    "subject": "U0606",
+    "risk_level": "Medium",
+    "risk_score": 54.7,
+    "evidence": [
+      {
+        "rule": "AFTER_HOURS",
+        "description": "6 activities outside 07:00-19:00 on 2011-01-05, against a baseline of 0.0 (threshold 5.0). Seen on 1 day."
+      }
+    ],
+    "summary": "U0606 (Physicist, ResearchAndEngineering) has a Medium Risk Score of 54.7 based on 1 Finding(s): AFTER_HOURS. Most notable: 6 activities outside 07:00-19:00 on 2011-01-05, against a baseline of 0.0 (threshold 5.0). Seen on 1 day. This activity deviates from the user's baseline and requires human review before any action.",
+    "possible_benign_explanations": [
+      "A deadline, release or incident needing late work.",
+      "A temporary on-call rotation or a new shift pattern not yet in the baseline.",
+      "Working from another time zone while travelling.",
+      "A scheduled job or sync client running under the person's account."
+    ]
+  },
+  {
+    "item_id": "R777458",
+    "subject": "U0146",
+    "risk_level": "High",
+    "risk_score": 66.5,
+    "evidence": [
+      {
+        "rule": "SUSTAINED_INCREASE",
+        "description": "54 file transfers over 14 days in the window ending 2010-06-28, against a baseline of 14.4 (threshold 52.8). Seen on 4 days."
+      },
+      {
+        "rule": "EXECUTABLE_TO_USB",
+        "description": "1 executable files copied to removable media on 2010-07-12, against a baseline of 0.0 (threshold 0.0). Seen on 4 days."
+      }
+    ],
+    "summary": "The subject's activity deviated from their baseline in two ways: a sustained increase in file transfers over a 14-day period and an increase in executable files copied to removable media. The risk level is High with a score of 66.5. Human review is required before any action.",
+    "possible_benign_explanations": [
+      "A longer project phase, such as a product launch or audit season.",
+      "Gradually adopting offline or local workflows.",
+      "Portable versions of approved software."
+    ]
+  },
+  {
+    "item_id": "R847954",
+    "subject": "U0098",
+    "risk_level": "High",
+    "risk_score": 87.6,
+    "evidence": [
+      {
+        "rule": "AFTER_HOURS",
+        "description": "27 activities outside 07:00-19:00 on 2026-09-17, against a baseline of 0.0 (threshold 5.0). Seen on 4 days."
+      },
+      {
+        "rule": "SUSTAINED_INCREASE",
+        "description": "46 file transfers over 14 days in the window ending 2026-09-29, against a baseline of 14.0 (threshold 30.8). Seen on 12 days."
+      }
+    ],
+    "summary": "The subject's activity deviated from their baseline in two ways: 27 activities outside regular working hours on 2026-09-17 and 46 file transfers over 14 days in the window ending 2026-09-29. These deviations are above their respective thresholds of 5.0 and 30.8. Human review is required before any action. Risk level: High, score: 87.6.",
+    "possible_benign_explanations": [
+      "A deadline, release or incident needing late work.",
+      "A scheduled job or sync client running under the person's account.",
+      "Covering for an absent colleague."
+    ]
+  },
+  {
+    "item_id": "R733983",
+    "subject": "U0035",
+    "risk_level": "High",
+    "risk_score": 96.3,
+    "evidence": [
+      {
+        "rule": "MASS_DOWNLOAD",
+        "description": "30 file transfers in one day on 2026-09-28, against a baseline of 1.6 (threshold 25.0). Seen on 2 days."
+      },
+      {
+        "rule": "NEW_DEVICE_TRANSFER",
+        "description": "30 transfers from a device not seen in the baseline on 2026-09-28, against a baseline of 0.0 (threshold 5.0). Seen on 2 days."
+      },
+      {
+        "rule": "SUSTAINED_INCREASE",
+        "description": "78 file transfers over 14 days in the window ending 2026-09-30, against a baseline of 23.0 (threshold 44.2). Seen on 3 days."
+      }
+    ],
+    "summary": "The activity for U0035 presents a High risk level with a score of 96.3, based on 3 findings. The activity included 30 file transfers in one day, significantly exceeding the baseline, and 30 transfers from a device not seen in the baseline. Additionally, there was a sustained increase in file transfers over 14 days. Human review is required before any action is taken.",
+    "possible_benign_explanations": [
+      "Preparing a report, audit pack or board submission that needs many files at once.",
+      "Migrating files to a new system, laptop or project share.",
+      "A replacement laptop or newly issued device not yet registered.",
+      "Using a shared lab or meeting-room machine."
+    ]
+  },
+  {
+    "item_id": "R249105",
+    "subject": "U0789",
+    "risk_level": "High",
+    "risk_score": 66.0,
+    "evidence": [
+      {
+        "rule": "NEW_USB_USER",
+        "description": "2 USB device connections on 2010-09-11, against a baseline of 0.0 (threshold 0.0). Seen on 3 days."
+      },
+      {
+        "rule": "OTHER_USER_PC",
+        "description": "1 logons to another user's assigned PC on 2010-06-14, against a baseline of 0.0 (threshold 0.0). Seen on 2 days."
+      }
+    ],
+    "summary": "The activity presents a High risk level with a score of 66.0. Deviations from the baseline include 2 USB device connections on 2010-09-11 and logging into another user's assigned PC on 2010-06-14. Human review is required before any action is taken.",
+    "possible_benign_explanations": [
+      "A new device that needs USB setup.",
+      "Hot-desking, or a colleague's PC used temporarily during hardware repair.",
+      "Training or pair-working sessions.",
+      "IT support or desk-side assistance."
+    ]
+  },
+  {
+    "item_id": "R811465",
+    "subject": "U0035",
+    "risk_level": "High",
+    "risk_score": 96.3,
+    "evidence": [
+      {
+        "rule": "MASS_DOWNLOAD",
+        "description": "30 file transfers in one day on 2026-09-28, against a baseline of 1.6 (threshold 25.0). Seen on 2 days."
+      },
+      {
+        "rule": "NEW_DEVICE_TRANSFER",
+        "description": "30 transfers from a device not seen in the baseline on 2026-09-28, against a baseline of 0.0 (threshold 5.0). Seen on 2 days."
+      },
+      {
+        "rule": "SUSTAINED_INCREASE",
+        "description": "78 file transfers over 14 days in the window ending 2026-09-30, against a baseline of 23.0 (threshold 44.2). Seen on 3 days."
+      }
+    ],
+    "summary": "U0035 (Sales Manager, Sales) has a High Risk Score of 96.3 based on 3 Finding(s): MASS_DOWNLOAD, NEW_DEVICE_TRANSFER, SUSTAINED_INCREASE. Most notable: 30 file transfers in one day on 2026-09-28, against a baseline of 1.6 (threshold 25.0). Seen on 2 days. This activity deviates from the user's baseline and requires human review before any action.",
+    "possible_benign_explanations": [
+      "Preparing a report, audit pack or board submission that needs many files at once.",
+      "Migrating files to a new system, laptop or project share.",
+      "Offline work before travel, with approval to work offline.",
+      "A sync tool or script re-downloading a folder after a reset."
+    ]
+  },
+  {
+    "item_id": "R970265",
+    "subject": "U0789",
+    "risk_level": "High",
+    "risk_score": 66.0,
+    "evidence": [
+      {
+        "rule": "NEW_USB_USER",
+        "description": "2 USB device connections on 2010-09-11, against a baseline of 0.0 (threshold 0.0). Seen on 3 days."
+      },
+      {
+        "rule": "OTHER_USER_PC",
+        "description": "1 logons to another user's assigned PC on 2010-06-14, against a baseline of 0.0 (threshold 0.0). Seen on 2 days."
+      }
+    ],
+    "summary": "A High-risk activity has been detected. The subject's baseline for NEW_USB_USER and OTHER_USER_PC has been exceeded, with 2 and 1 logons respectively, on 3 and 2 days. Human review is required before any action. Risk level: High, Risk score: 66.0.",
+    "possible_benign_explanations": [
+      "A new task that needs removable media, such as a presentation at an offline venue or a lab instrument.",
+      "A new device that needs USB setup.",
+      "Approved transfers to an air-gapped system.",
+      "Charging a phone or other device (some connections log as storage)."
+    ]
+  },
+  {
+    "item_id": "R433450",
+    "subject": "U0002",
+    "risk_level": "Medium",
+    "risk_score": 51.1,
+    "evidence": [
+      {
+        "rule": "SUSTAINED_INCREASE",
+        "description": "75 file transfers over 14 days in the window ending 2026-09-30, against a baseline of 29.0 (threshold 58.6). Seen on 8 days."
+      }
+    ],
+    "summary": "A sustained increase in file transfers was observed, with 75 transfers over 14 days, exceeding the baseline of 29.0 by 58.6. This activity deviated from the user's baseline on 8 days. The risk level is Medium. Human review is required before any action.",
+    "possible_benign_explanations": [
+      "A longer project phase, such as a product launch or audit season.",
+      "A changed role that involves more document handling.",
+      "Gradually adopting offline or local workflows."
+    ]
+  },
+  {
+    "item_id": "R643756",
+    "subject": "U0146",
+    "risk_level": "High",
+    "risk_score": 66.5,
+    "evidence": [
+      {
+        "rule": "SUSTAINED_INCREASE",
+        "description": "54 file transfers over 14 days in the window ending 2010-06-28, against a baseline of 14.4 (threshold 52.8). Seen on 4 days."
+      },
+      {
+        "rule": "EXECUTABLE_TO_USB",
+        "description": "1 executable files copied to removable media on 2010-07-12, against a baseline of 0.0 (threshold 0.0). Seen on 4 days."
+      }
+    ],
+    "summary": "The activity presents a High risk level with a score of 66.5. Observations include 54 file transfers over 14 days, which is significantly higher than the baseline of 14.4, and the copying of 1 executable file to removable media. Human review is required before any action is taken.",
+    "possible_benign_explanations": [
+      "A longer project phase, such as a product launch or audit season.",
+      "A changed role that involves more document handling.",
+      "Gradually adopting offline or local workflows.",
+      "IT staff carrying installers or diagnostic tools."
+    ]
+  },
+  {
+    "item_id": "R419425",
+    "subject": "U0098",
+    "risk_level": "High",
+    "risk_score": 87.6,
+    "evidence": [
+      {
+        "rule": "AFTER_HOURS",
+        "description": "27 activities outside 07:00-19:00 on 2026-09-17, against a baseline of 0.0 (threshold 5.0). Seen on 4 days."
+      },
+      {
+        "rule": "SUSTAINED_INCREASE",
+        "description": "46 file transfers over 14 days in the window ending 2026-09-29, against a baseline of 14.0 (threshold 30.8). Seen on 12 days."
+      }
+    ],
+    "summary": "The activity presents a High risk level with a score of 87.6. Deviations from the baseline include 27 activities occurring outside of standard hours on 2026-09-17, and 46 file transfers over 14 days ending 2026-09-29. Human review is required before any action is taken.",
+    "possible_benign_explanations": [
+      "A deadline, release or incident needing late work.",
+      "A temporary on-call rotation or a new shift pattern not yet in the baseline.",
+      "A longer project phase, such as a product launch or audit season.",
+      "A changed role that involves more document handling."
+    ]
+  },
+  {
+    "item_id": "R171845",
+    "subject": "U0002",
+    "risk_level": "Medium",
+    "risk_score": 51.1,
+    "evidence": [
+      {
+        "rule": "SUSTAINED_INCREASE",
+        "description": "75 file transfers over 14 days in the window ending 2026-09-30, against a baseline of 29.0 (threshold 58.6). Seen on 8 days."
+      }
+    ],
+    "summary": "The activity presents a Medium risk level with a score of 51.1. The primary deviation observed was a sustained increase in file transfers, reaching 75 transfers over 14 days, which is above the established baseline of 29.0. This pattern was observed on 8 separate days. Human review is required before any action is taken.",
+    "possible_benign_explanations": [
+      "A longer project phase, such as a product launch or audit season.",
+      "A changed role that involves more document handling.",
+      "Gradually adopting offline or local workflows."
+    ]
+  }
+]

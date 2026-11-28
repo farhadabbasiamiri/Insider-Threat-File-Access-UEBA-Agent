@@ -6,12 +6,13 @@ Env: UEBA_RATING_DIR (default data/rating), created with `python -m ueba.rating 
 
 from __future__ import annotations
 
+import json
 import os
 from pathlib import Path
 
 import streamlit as st
 
-from ueba.rating import CRITERIA, RatingStore, load_rating_set
+from ueba.rating import CRITERIA, RatingStore
 
 FOLDER = Path(os.environ.get("UEBA_RATING_DIR", "data/rating"))
 
@@ -26,7 +27,8 @@ if not (FOLDER / "items.json").exists():
     st.error(f"No rating set in `{FOLDER}`. Create it with `.venv/bin/python -m ueba.rating build`.")
     st.stop()
 
-items, _key = load_rating_set(FOLDER)
+# Only the blinded items are needed here; key.json stays with whoever runs `analyse`.
+items = json.loads((FOLDER / "items.json").read_text())
 store = RatingStore(FOLDER / "ratings.json")
 
 rater = st.text_input("Your name", key="rater")
