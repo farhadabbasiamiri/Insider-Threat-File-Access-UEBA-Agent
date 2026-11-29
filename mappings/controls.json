@@ -1,10 +1,10 @@
 {
-  "verified": false,
-  "attack_version": null,
+  "verified": true,
+  "attack_version": "20.1",
   "nist_revision": "SP 800-53 Rev. 5",
-  "verified_by": null,
-  "verified_on": null,
-  "note": "Draft mapping written from memory; every ID must be verified against the current MITRE ATT&CK release and NIST SP 800-53 Rev. 5 before reporting (FR-11). Techniques describe activity the Finding is consistent with, never a conclusion about the user.",
+  "verified_by": "Jai Dey",
+  "verified_on": "2026-11-29",
+  "note": "IDs and names checked against official MITRE ATT&CK and NIST sources. Verification covers identifier and name accuracy. ATT&CK mappings are investigative associations requiring corroborating evidence, not confirmed attacks. NIST mappings identify related controls, not proof of compliance. Sources, AI assistance and rule-specific qualifications are recorded in docs/control-mapping-verification.md.",
   "mappings": {
     "MASS_DOWNLOAD": {
       "attack": [
