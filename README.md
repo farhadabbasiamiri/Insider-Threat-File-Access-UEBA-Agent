@@ -124,6 +124,14 @@ uv run --locked python -m streamlit run src/ueba/app.py
 
 Open [the local dashboard](http://localhost:8501) and follow the [demo walkthrough](#open-the-dashboard) from Risk Ranking through the Review Decision. The environment variables apply to the current PowerShell window, so set them again when starting a new session.
 
+For subsequent Windows launches with AI summaries and hybrid policy search, keep Ollama running with `gemma4` and `embeddinggemma` downloaded, then double-click `start.bat` or run:
+
+```powershell
+.\start.bat
+```
+
+The launcher sets the project directory, `PYTHONPATH`, `UEBA_LLM=gemma4` and `UEBA_RAG=hybrid` for the app. It reuses the existing environment and data without changing Windows-wide settings. Complete dependency installation and generate the synthetic dataset once before using it.
+
 ## Data setup
 
 Both sources are optional to download. The synthetic data is generated locally in seconds.
